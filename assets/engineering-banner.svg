@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img" aria-labelledby="title">
+<title id="title">ROB549 Engineering</title>
+<rect width="1000" height="180" fill="#0a1421"/>
+<g transform="translate(68 50) scale(1.25)">
+<g fill="none" stroke="#effbf6" stroke-width="7" stroke-linejoin="round" stroke-linecap="square">
+<path d="M9 53V11h23l9 9v8l-9 9H9m20 0 13 16"/><path d="M61 11h20l9 9v24l-9 9H61l-9-9V20Z"/><path d="M103 53V11h23l8 8v7l-8 6h-23m23 0 10 8v5l-8 8h-25"/>
+</g><path d="M150 8v48" stroke="#a4ead4" stroke-width="2" opacity=".55"/>
+<g fill="none" stroke="#a4ead4" stroke-width="7" stroke-linejoin="round" stroke-linecap="square"><path d="M195 11h-29v20h21l8 8v6l-8 8h-21"/><path d="M220 11l-13 25h34m-8-25v42"/><path d="M258 53h18l12-12V20l-9-9h-17l-9 9v9l9 8h26"/></g></g>
+<path d="M491 47v86" stroke="#a4ead4" stroke-width="2" opacity=".55"/>
+<text x="550" y="108" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="600" fill="#effbf6">Engineering</text>
+</svg>
